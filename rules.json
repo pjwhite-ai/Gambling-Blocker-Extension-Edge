@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/blocked.html"
+      }
+    },
+    "condition": {
+      "requestDomains": [
+        "ballybet.com",
+        "bet365.com",
+        "betmgm.com",
+        "betonline.ag",
+        "betparx.com",
+        "betway.com",
+        "bovada.lv",
+        "sportsbook.caesars.com",
+        "draftkings.com",
+        "fanduel.com",
+        "fanatics.bet",
+        "fliff.com",
+        "mybookie.ag",
+        "pokerstars.com",
+        "stake.com",
+        "stake.us",
+        "sportsbook.fanatics.com",
+        "wildcasino.ag",
+        "xbet.ag"
+      ],
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/blocked.html"
+      }
+    },
+    "condition": {
+      "urlFilter": "|https://example.com/gambling-blocker-test|",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]
+
