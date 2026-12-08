@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings | Gambling Blocker</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="settings.js"></script>
+</head>
+<body>
+<main class="layout">
+  <header><p class="brand">Gambling Blocker</p><h1>Settings</h1>
+  <p>Choose which sites to block and who you can ask for a check-in.</p></header>
+  <section class="card">
+    <h2>Blocked sites</h2>
+    <p>The starter list covers common betting sites. Add more domains below.</p>
+    <form id="sites-form">
+      <label for="domains">Additional domains</label>
+      <textarea id="domains" rows="5" spellcheck="false" placeholder="betting.example" aria-describedby="domains-help" disabled></textarea>
+      <p class="note" id="domains-help">One domain per line. Each entry also covers its subdomains.</p>
+      <button id="save-sites" disabled>Save blocked sites</button>
+      <p class="status" id="sites-status" role="status"></p>
+    </form>
+    <details><summary>View starter list</summary><ul class="domains" id="starter"></ul></details>
+    <a class="test" href="https://example.com/gambling-blocker-test">Test the blocker</a>
+  </section>
+  <section class="card">
+    <h2>Support person</h2>
+    <p>Ask someone you trust if they’re comfortable receiving check-in requests. Their email stays in this Edge profile.</p>
+    <form id="contact-form">
+      <label for="contact">Email address</label>
+      <input type="email" id="contact" maxlength="254" autocomplete="off" placeholder="friend@example.com" disabled>
+      <p class="note">On a blocked page, you can open a draft to this address and send it yourself. Clear the address and save to remove it.</p>
+      <button id="save-contact" disabled>Save support person</button>
+      <p class="status" id="contact-status" role="status"></p>
+    </form>
+  </section>
+</main>
+</body>
+</html>
+
